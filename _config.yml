@@ -82,9 +82,9 @@ yandex_site_verification :
 naver_site_verification  :
 
 # Social Sharing
-twitter:
-  username               : xen0vas
-  og_image               : "/assets/images/minimal.png" 
+#twitter:
+#  username               : xen0vas
+#  og_image               : "/assets/images/minimal.png" 
 #linkedin:
  # username               : ?
  # app_id                 :
